@@ -6,10 +6,12 @@ Advanced full-stack starter project with a React dashboard, Express API, MongoDB
 - Frontend: React 18, Vite, Tailwind CSS, React Router, Axios, Recharts, Lucide
 - Backend: Node.js, Express, Mongoose, JWT, bcryptjs, Helmet, CORS
 - Database: MongoDB Atlas or local MongoDB
+
 ## Demo users
 -  Email:admin@smartcity.local   Password:Admin@12345
 -  Email:officer@smartcity.local Password:Officer@12345
 -  Email:citizen@smartcity.local Password:Citizen@12345
+
 ## Requirements
 - Node.js 20+
 - npm 10+
